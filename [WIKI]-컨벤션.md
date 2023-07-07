@@ -28,6 +28,16 @@
 #WIP: working in process 아직 작업중인 내용 
 ```
 
+### 커밋 템플릿 설정하는 법
+
+개인마다 따로따로 설정
+
+```
+touch ~/.gitmessage.txt
+vim ~/.gitmessage.txt
+//위 내용 작성
+git config --global commit.template ~/.gitmessage.txt
+```
 
 ## 코드 컨벤션
 
