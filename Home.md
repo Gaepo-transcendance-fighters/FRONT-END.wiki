@@ -1,5 +1,8 @@
 Welcome to the FRONT-END wiki!
 
+![메인 테마](https://github.com/Gaepo-transcendance-fighters/FRONT-END/assets/54823522/934a0767-844b-4226-9446-1e9405612de3)
+
+***
 
 ## 2023년 07월
 |     일     |     월     |     화     |     수     |     목     |     금     |     토     |
