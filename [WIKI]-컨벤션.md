@@ -59,3 +59,8 @@ git config --global commit.template ~/.gitmessage.txt
   "extends": ["airbnb", "airbnb/hooks", "airbnb-typescript", "prettier"]
 }
 ```
+
+
+### 컴포넌트는 
+
+### 컴포넌트는 파일명, 함수명을 파스칼
