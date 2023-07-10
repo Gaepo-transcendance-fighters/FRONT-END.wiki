@@ -61,6 +61,8 @@ git config --global commit.template ~/.gitmessage.txt
 ```
 
 
-### 컴포넌트는 
+### 함수는 화살표 함수로
+
+### 변수명은 카멜
 
 ### 컴포넌트는 파일명, 함수명을 파스칼
